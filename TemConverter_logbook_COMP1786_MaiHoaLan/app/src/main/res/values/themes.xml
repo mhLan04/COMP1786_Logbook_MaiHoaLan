@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TemConverter_logbook_COMP1786_MaiHoaLan" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.TemConverter_logbook_COMP1786_MaiHoaLan" parent="Base.Theme.TemConverter_logbook_COMP1786_MaiHoaLan" />
+</resources>

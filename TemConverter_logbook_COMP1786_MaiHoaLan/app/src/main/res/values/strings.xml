@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Temp Converter</string>
+    <string name="enter_temperature">Enter Temperature</string>
+    <string name="convert_button">Convert</string>
+    <string name="result_default">Result: --</string>
+    <string name="label_from">From:</string>
+    <string name="label_to">To:</string>
+    <string name="error_empty">Please enter a temperature.</string>
+    <string name="error_invalid_number">Invalid number format.</string>
+    <string name="error_absolute_zero">Temperature cannot be below Absolute Zero!</string>
+
+    <string-array name="temperature_scales">
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+    </string-array>
+</resources>
